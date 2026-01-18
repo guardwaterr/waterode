@@ -1,0 +1,238 @@
+# ============================================
+# WATER GUARD - Clean Repository .gitignore
+# For GitHub Actions APK/AAB generation
+# ============================================
+
+# ============================================
+# FLUTTER/DART CORE
+# ============================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+**/doc/api/
+pubspec.lock
+
+# Flutter generated files
+.packages
+.metadata
+**/generated_plugin_registrant.dart
+**/GeneratedPluginRegistrant.*
+
+# ============================================
+# ANDROID - CRITICAL FOR PRIVACY
+# ============================================
+# Local properties (contains your username/paths)
+**/local.properties
+
+# Build outputs
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+/android/.gradle/
+/android/app/build/
+/android/build/
+**/captures/
+
+# Gradle wrapper (can be regenerated)
+/android/gradlew
+/android/gradlew.bat
+/android/gradle/wrapper/gradle-wrapper.jar
+
+# Signing keys (NEVER commit these)
+**/*.jks
+**/*.keystore
+**/key.properties
+**/upload-keystore.jks
+**/release-keystore.jks
+**/waterguard-release.jks
+
+# Keystore generation outputs (NEVER commit these)
+**/keystore-base64.txt
+**/keystore*.base64
+**/*-keystore.txt
+
+# Native build
+**/.cxx/
+**/.externalNativeBuild/
+
+# ============================================
+# iOS - CRITICAL FOR PRIVACY
+# ============================================
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/App.framework/
+**/ios/Flutter/Flutter.framework/
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/ios/.symlinks/
+**/ios/Pods/
+**/ios/Podfile.lock
+**/ios/**/xcuserdata/
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.moved-aside
+**/ios/**/*.pbxuser
+**/ios/**/*.perspectivev3
+**/ios/**/DerivedData/
+**/ios/**/.generated/
+
+# ============================================
+# WINDOWS/LINUX/MACOS - Generated Files
+# ============================================
+**/windows/flutter/ephemeral/
+**/linux/flutter/ephemeral/
+**/macos/Flutter/ephemeral/
+**/macos/Pods/
+
+# Visual Studio files (may contain user info)
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+x64/
+x86/
+*.[Cc]ache
+!*.[Cc]ache/
+
+# ============================================
+# WEB
+# ============================================
+/web/.dart_tool/
+
+# ============================================
+# IDE & EDITOR - MAY CONTAIN USER SETTINGS
+# ============================================
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code (uncomment if you want to exclude)
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Cursor IDE
+.cursor/
+
+# ============================================
+# OS GENERATED FILES - PERSONAL INFO RISK
+# ============================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ============================================
+# LOGS & CRASH REPORTS
+# ============================================
+*.log
+*.logs
+crash_report/
+crash-reports/
+*.crash
+*.stacktrace
+*.dmp
+
+# ============================================
+# MISCELLANEOUS
+# ============================================
+*.class
+*.pyc
+*.swp
+*.swo
+*.swn
+.atom/
+.build/
+.buildlog/
+.history/
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+~$*
+
+# ============================================
+# SECRETS & SENSITIVE DATA - CRITICAL
+# ============================================
+# Environment files
+.env
+.env.*
+*.env
+.env.local
+.env.development
+.env.production
+
+# API Keys / Credentials
+**/secrets/
+**/credentials/
+**/api_keys/
+*.pem
+*.p12
+*.key
+*.crt
+google-services.json
+GoogleService-Info.plist
+
+# Firebase (if you add it later)
+**/firebase_app_id_file.json
+
+# Documentation
+documentation/
+
+# ============================================
+# SYMBOLICATION & OBFUSCATION
+# ============================================
+app.*.symbols
+app.*.map.json
+*.obfuscation.map
+
+# ============================================
+# TEST & COVERAGE
+# ============================================
+coverage/
+.test_coverage/
+*.lcov
+
+# ============================================
+# DOCUMENTATION (optional - keep if needed)
+# ============================================
+# Uncomment to exclude documentation:
+# /documentation/
